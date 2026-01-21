@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1",
+    "title": "Central Restaurante",
+    "rating": 4.9,
+    "reviews": 1250,
+    "category": "Alta Cocina",
+    "location": "Barranco, Lima",
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800",
+    "shrotDescription": "Experiencia gastronómica de alturas del Perú",
+    "description": "Restaurante de alta cocina peruana que explora los ecosistemas del Perú a través de ingredientes autóctonos de diferentes altitudes. Reconocido internacionalmente por su propuesta innovadora."
+  },
+  {
+    "id": "2",
+    "title": "La Mar Cevichería",
+    "rating": 4.7,
+    "reviews": 2100,
+    "category": "Cevichería",
+    "location": "Miraflores, Lima",
+    "image": "https://images.unsplash.com/photo-1626074353765-517a681e40be?w=800",
+    "shrotDescription": "El mejor ceviche de Lima",
+    "description": "Cevichería icónica que ofrece pescados y mariscos frescos del día. Especialidad en ceviche clásico, tiraditos y causas. Ambiente casual y familiar."
+  },
+  {
+    "id": "3",
+    "title": "Maido Nikkei",
+    "rating": 4.8,
+    "reviews": 980,
+    "category": "Nikkei",
+    "location": "Miraflores, Lima",
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800",
+    "shrotDescription": "Fusión peruano-japonesa de autor",
+    "description": "Cocina Nikkei contemporánea que fusiona lo mejor de la tradición culinaria peruana y japonesa. Destacan sus nigiris con toques peruanos y ceviches nikkei."
+  },
+  {
+    "id": "4",
+    "title": "El Tío Mario",
+    "rating": 4.5,
+    "reviews": 1680,
+    "category": "Criolla",
+    "location": "Surquillo, Lima",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800",
+    "shrotDescription": "Comida criolla tradicional desde 1965",
+    "description": "Restaurante familiar que sirve platos criollos tradicionales como ají de gallina, seco de res y arroz con pollo. Recetas caseras transmitidas por generaciones."
+  },
+  {
+    "id": "5",
+    "title": "Panchita",
+    "rating": 4.6,
+    "reviews": 1420,
+    "category": "Parrillas",
+    "location": "Miraflores, Lima",
+    "image": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800",
+    "shrotDescription": "Anticuchos y parrillas peruanas",
+    "description": "Especialistas en anticuchos de corazón, parrillas y platos a la brasa. Ambiente acogedor con decoración que celebra la cultura peruana."
+  },
+  {
+    "id": "6",
+    "title": "Isolina Taberna",
+    "rating": 4.7,
+    "reviews": 1890,
+    "category": "Criolla",
+    "location": "Barranco, Lima",
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "shrotDescription": "Taberna peruana con sabores tradicionales",
+    "description": "Taberna que rescata recetas tradicionales peruanas con un toque contemporáneo. Destacan el tacu tacu, el lomo saltado y los chicharrones."
+  },
+  {
+    "id": "7",
+    "title": "Astrid y Gastón",
+    "rating": 4.9,
+    "reviews": 1560,
+    "category": "Alta Cocina",
+    "location": "San Isidro, Lima",
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800",
+    "shrotDescription": "Pioneros de la cocina peruana moderna",
+    "description": "Casa hacienda que ofrece una experiencia gastronómica única. Menú degustación que recorre la geografía peruana con técnicas de vanguardia."
+  },
+  {
+    "id": "8",
+    "title": "La Lucha Sanguchería",
+    "rating": 4.4,
+    "reviews": 2340,
+    "category": "Sanguchería",
+    "location": "Miraflores, Lima",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800",
+    "shrotDescription": "Los mejores sánguches de Lima",
+    "description": "Sanguchería tradicional famosa por su chicharrón, jamón del país y pavo. Perfectos para desayuno o almuerzo. Pan recién horneado."
+  },
+  {
+    "id": "9",
+    "title": "Osaka Cocina Nikkei",
+    "rating": 4.6,
+    "reviews": 1150,
+    "category": "Nikkei",
+    "location": "San Isidro, Lima",
+    "image": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?w=800",
+    "shrotDescription": "Sabores del Pacífico en fusión",
+    "description": "Restaurante que celebra la fusión nikkei con rolls creativos, tiraditos especiales y makis con ingredientes peruanos como rocoto y ají amarillo."
+  },
+  {
+    "id": "10",
+    "title": "Don Fernando",
+    "rating": 4.5,
+    "reviews": 890,
+    "category": "Chifa",
+    "location": "Jesús María, Lima",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800",
+    "shrotDescription": "Chifa tradicional desde 1977",
+    "description": "Restaurante chifa clásico con platos peruano-cantoneses. Especialidades: aeropuerto, tallarín saltado y wantan frito. Atención familiar y porciones generosas."
+  }
+]

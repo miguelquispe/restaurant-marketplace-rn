@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "name": "Alta Cocina",
+    "icon": "🌟"
+  },
+  {
+    "id": "2",
+    "name": "Cevichería",
+    "icon": "🐟"
+  },
+  {
+    "id": "3",
+    "name": "Nikkei",
+    "icon": "🍣"
+  },
+  {
+    "id": "4",
+    "name": "Criolla",
+    "icon": "🍲"
+  },
+  {
+    "id": "5",
+    "name": "Parrillas",
+    "icon": "🔥"
+  },
+  {
+    "id": "6",
+    "name": "Sanguchería",
+    "icon": "🥖"
+  },
+  {
+    "id": "7",
+    "name": "Chifa",
+    "icon": "🥡"
+  }
+]

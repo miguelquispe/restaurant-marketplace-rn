@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "restaurantId": "1",
+    "userName": "María González",
+    "rating": 5,
+    "comment": "Experiencia inolvidable. Cada plato es una obra de arte que cuenta una historia del Perú.",
+    "date": "2026-01-15"
+  },
+  {
+    "id": "2",
+    "restaurantId": "2",
+    "userName": "Carlos Mendoza",
+    "rating": 5,
+    "comment": "El mejor ceviche que he probado. Pescado fresco y el punto de cocción perfecto.",
+    "date": "2026-01-18"
+  },
+  {
+    "id": "3",
+    "restaurantId": "3",
+    "userName": "Ana Rodríguez",
+    "rating": 5,
+    "comment": "La fusión perfecta entre Perú y Japón. Los nigiris son espectaculares.",
+    "date": "2026-01-10"
+  },
+  {
+    "id": "4",
+    "restaurantId": "4",
+    "userName": "Jorge Vargas",
+    "rating": 4,
+    "comment": "Comida casera deliciosa. El ají de gallina como el de mi abuela.",
+    "date": "2026-01-12"
+  },
+  {
+    "id": "5",
+    "restaurantId": "5",
+    "userName": "Patricia Silva",
+    "rating": 5,
+    "comment": "Los anticuchos están buenísimos. Ambiente agradable y buen servicio.",
+    "date": "2026-01-14"
+  },
+  {
+    "id": "6",
+    "restaurantId": "6",
+    "userName": "Luis Flores",
+    "rating": 5,
+    "comment": "El tacu tacu es increíble. Precios justos y porciones generosas.",
+    "date": "2026-01-16"
+  },
+  {
+    "id": "7",
+    "restaurantId": "7",
+    "userName": "Carmen Torres",
+    "rating": 5,
+    "comment": "Una experiencia gastronómica de primer nivel. Cada detalle está cuidado.",
+    "date": "2026-01-11"
+  },
+  {
+    "id": "8",
+    "restaurantId": "8",
+    "userName": "Roberto Díaz",
+    "rating": 4,
+    "comment": "El chicharrón está perfecto. Ideal para un desayuno contundente.",
+    "date": "2026-01-19"
+  },
+  {
+    "id": "9",
+    "restaurantId": "9",
+    "userName": "Sofía Ramos",
+    "rating": 5,
+    "comment": "Los makis con rocoto son mi favorito. Combinación perfecta de sabores.",
+    "date": "2026-01-13"
+  },
+  {
+    "id": "10",
+    "restaurantId": "10",
+    "userName": "Fernando Castro",
+    "rating": 4,
+    "comment": "Chifa clásico y auténtico. El aeropuerto nunca falla.",
+    "date": "2026-01-17"
+  }
+]
